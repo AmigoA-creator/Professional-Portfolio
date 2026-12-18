@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>Seabreeze Nature Tours – Concept</title>
+<meta name="description" content="Responsive landing page for Saint Vincent and the Grenadines tour company offering boat trips, fishing charters, island visits and sunset cruises, with a booking enquiry form. Sample web design project.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<div class="top"><b style="display:flex;align-items:center;gap:10px"><img src="logo.png" alt="" width="40" height="36" style="height:36px;width:auto">Seabreeze Nature Tours</b><nav aria-label="Main"><a href="#tours">Tours</a><a href="#book">Book</a></nav></div>
+<img class="sail" src="logo.png" alt="Seabreeze Nature Tours logo: a dolphin curving around flying birds">
+<div class="inner"><h1>Explore Saint Vincent and the Grenadines.</h1>
+<p>Boat trips, island visits and wildlife tours with a local crew.</p>
+<a class="btn" href="#book">Book a tour</a></div>
+<svg class="waves" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60c150-40 300 40 450 0s300-40 450 0 200 30 300 0v60H0z" fill="#fff" opacity=".18"/><path d="M0 85c150-35 300 35 450 0s300-35 450 0 200 25 300 0v35H0z" style="fill:var(--bg)"/></svg>
+</header>
+<section id="tours"><h2>Choose your trip</h2><p class="lead">Pick a tour, send your request, and we will confirm the details by email.</p>
+<div class="tours">
+<article class="tour"><h3>Bequia Trips</h3><p class="desc">Take a boat day trip to Bequia, the largest of the Grenadines islands.</p><a class="pick" href="#book" data-tour="Bequia Trips">Book this tour</a></article>
+<article class="tour"><h3>Fishing Charters</h3><p class="desc">Go out on the water with a local crew and try your luck.</p><a class="pick" href="#book" data-tour="Fishing Charters">Book this tour</a></article>
+<article class="tour"><h3>Tobago Cays Trips</h3><p class="desc">Visit the protected reefs and clear water of the Tobago Cays.</p><a class="pick" href="#book" data-tour="Tobago Cays Trips">Book this tour</a></article>
+<article class="tour"><h3>Pirates Set, Wallilabou</h3><p class="desc">Stop at Wallilabou Bay and see the old pirate film set.</p><a class="pick" href="#book" data-tour="Pirates Set, Wallilabou">Book this tour</a></article>
+<article class="tour"><h3>Whale and Dolphin Watching</h3><p class="desc">Look for dolphins and whales along the coast.</p><a class="pick" href="#book" data-tour="Whale and Dolphin Watching">Book this tour</a></article>
+<article class="tour"><h3>Falls of Baleine</h3><p class="desc">Arrive by boat at the waterfall on the northern coast.</p><a class="pick" href="#book" data-tour="Falls of Baleine">Book this tour</a></article>
+<article class="tour"><h3>Mustique</h3><p class="desc">Spend the day on the quiet, beautiful island of Mustique.</p><a class="pick" href="#book" data-tour="Mustique">Book this tour</a></article>
+<article class="tour"><h3>Mopion Island</h3><p class="desc">Swim and relax on a tiny sandy island in the Grenadines.</p><a class="pick" href="#book" data-tour="Mopion Island">Book this tour</a></article>
+<article class="tour"><h3>Pick-ups and Drop-offs</h3><p class="desc">Rides to and from your hotel, the airport and the ports.</p><a class="pick" href="#book" data-tour="Pick-ups and Drop-offs">Book this tour</a></article>
+<article class="tour"><h3>Sunset Cruises</h3><p class="desc">End the day on the water as the sun goes down.</p><a class="pick" href="#book" data-tour="Sunset Cruises">Book this tour</a></article>
+</div></section>
+<section class="book" id="book"><h2>Request a booking</h2><p class="lead">Fill in the form and we will confirm by email.</p>
+<form id="f" novalidate>
+<div><label for="n">Full name</label><input id="n" required autocomplete="name"><div class="err" id="en"></div></div>
+<div><label for="e">Email</label><input id="e" type="email" required autocomplete="email"><div class="err" id="ee"></div></div>
+<div><label for="t">Tour</label><select id="t"><option>Bequia Trips</option><option>Fishing Charters</option><option>Tobago Cays Trips</option><option>Pirates Set, Wallilabou</option><option>Whale and Dolphin Watching</option><option>Falls of Baleine</option><option>Mustique</option><option>Mopion Island</option><option>Pick-ups and Drop-offs</option><option>Sunset Cruises</option></select></div>
+<div><label for="d">Date</label><input id="d" type="date" required><div class="err" id="ed"></div></div>
+<div class="full"><label for="m">Notes (optional)</label><textarea id="m" rows="3"></textarea></div>
+<div class="full"><button class="btn" type="submit">Send request</button></div></form>
+<div id="ok" role="status" tabindex="-1"></div></section>
+<footer>Thank you for choosing seabreeze nature tours.</footer>
+<script src="script.js"></script></body>
+</html>
